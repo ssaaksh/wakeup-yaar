@@ -1,8 +1,7 @@
-name:Build Wakeup Yaar APK
 on:
-  push:
-    branches: [main, master]
-  workflow_dispatch:
+push:
+branches: [main, master]
+ workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
