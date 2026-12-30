@@ -1,4 +1,4 @@
-name: Build Wakeup Yaar APK
+name:Build Wakeup Yaar APK
 on:
   push:
     branches: [main, master]
